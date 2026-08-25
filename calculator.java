@@ -1,9 +1,13 @@
 public class calculator
-  {
-    public int add()
-    {
-    }
-    public static void main(String args[])
-    {
-    }
-  }
+{
+public int add(int a,int b)
+{
+int c=a+b;
+return c;
+}
+public static void main(string args[])
+{
+calculator cal = new calculator();  
+system.out.println("the sum of two numbers is"+(call.add(2,3));
+}
+}
